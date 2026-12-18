@@ -26,7 +26,7 @@ binding = "AI"
 # KV 缓存：/api/ip、/api/dns、/api/whois 等带缓存的接口依赖此绑定
 [[kv_namespaces]]
 binding = "CACHE"
-id = "7fd0a5eff59f466cbc71335ad3c843bb"
+id = "164c5e68414842c0b1fbf540fd3a46ea"
 
 # Secrets 不写进仓库，用 CLI 或 Dashboard 配置：
 # npx wrangler secret put EXCHANGE_API_KEY
