@@ -81,9 +81,6 @@ export function HomePage() {
           })}
         </div>
       )}
-      <footer className="mt-10 py-4 text-center text-xs text-text-muted">
-        <a href="https://simafri.com/en/vps/" rel="sponsored">Powered by Simafri VPS</a>
-      </footer>
     </div>
   )
 }
